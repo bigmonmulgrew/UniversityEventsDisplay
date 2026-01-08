@@ -9,28 +9,33 @@ async function loadEvent(jsonPath, eventContainerId, footerId) {
     const data = await response.json();
 
     const container = document.getElementById(eventContainerId);
-
     const truncatedDescription = truncateWords(data.description, 50);
 
     container.innerHTML = `
         <img src="${data.image}" class="event-image" alt="event image">
 
-        <div class="event-title">${data.title}</div>
+        <div class="event-title clickable">${data.title}</div>
         <div class="event-date">${data.date}</div>
         <div class="event-description">${truncatedDescription}</div>
 
-        <div class="qr-container">
+        <div class="qr-container clickable">
             <canvas id="${eventContainerId}-qr"></canvas>
             <div><small>Scan for more info</small></div>
         </div>
     `;
 
-    // Generate QR — now bigger (200px)
+    // Generate QR
     new QRious({
         element: document.getElementById(`${eventContainerId}-qr`),
         size: 200,
         value: data.link
     });
+
+    // Click handling (title + QR)
+    const openLink = () => window.open(data.link, "_blank");
+
+    container.querySelector(".event-title").addEventListener("click", openLink);
+    container.querySelector(".qr-container").addEventListener("click", openLink);
 
     // Footer notice counts
     document.getElementById(footerId).innerHTML = `

@@ -67,6 +67,18 @@ body {
     border-top: 1px solid #ccc;
 }
 
+.clickable {
+    cursor: pointer;
+}
+
+.event-title.clickable:hover {
+    text-decoration: underline;
+}
+
+.qr-container.clickable:hover {
+    opacity: 0.9;
+}
+
 /* ---------------------------------------------------------
    UNIVERSITY REGION (left)
    Inspired by Uni of Derby branding
