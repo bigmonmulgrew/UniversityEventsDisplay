@@ -1,0 +1,154 @@
+/* ---------------------------------------------------------
+   GLOBAL APP REGION (neutral)
+--------------------------------------------------------- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+#container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Shared structural styling */
+.side {
+    width: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.header {
+    margin-top: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Event cards — neutral */
+.event {
+    margin-top: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+.event-title {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.event-date {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.event-description {
+    margin-bottom: 15px;
+}
+
+.qr-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.footer {
+    position: absolute;
+    bottom: 10px;
+    width: 90%;
+    padding: 10px;
+    text-align: center;
+    color: #333;
+    font-size: 14px;
+    border-top: 1px solid #ccc;
+}
+
+/* ---------------------------------------------------------
+   UNIVERSITY REGION (left)
+   Inspired by Uni of Derby branding
+   - Dark navy background header
+   - Subtle academic styling
+--------------------------------------------------------- */
+
+#uni-side {
+    border-right: 2px solid #ccc;
+    background: #ffffff;
+}
+
+#uni-side .header {
+    background: #0A1A2F;        /* Derby navy */
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#uni-side .event {
+    border-left: 6px solid #0A1A2F;
+}
+
+/* ---------------------------------------------------------
+   UNION REGION (right)
+   Inspired by UDSU branding
+   - Bright accent colour
+   - Friendly student-oriented style
+--------------------------------------------------------- */
+
+#union-side {
+    background: #ffffff;
+}
+
+#union-side .header {
+    background: #2DD6C1;       /* UDSU teal */
+    color: #002147;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#union-side .event {
+    border-left: 6px solid #2DD6C1;
+}
+
+
+/* Larger text for readability */
+.event-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.event-date {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.event-description {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+/* Larger QR codes */
+.qr-container canvas {
+    width: 200px !important;
+    height: 200px !important;
+}
+
+/* Event images */
+.event-image {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Alignment rules */
+#uni-side .qr-container {
+    text-align: left;
+}
+
+#union-side .qr-container {
+    text-align: right;
+}

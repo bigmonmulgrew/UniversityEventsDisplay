@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lecture Notification Demo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Code generator (no external hosting needed) -->
+    <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+</head>
+
+<body>
+    <div id="container">
+
+        <!-- UNIVERSITY SIDE -->
+        <div class="side" id="uni-side">
+            <h1 class="header">University Events</h1>
+            <div class="event" id="uni-event"></div>
+            <div class="footer" id="uni-footer"></div>
+        </div>
+
+        <!-- UNION SIDE -->
+        <div class="side" id="union-side">
+            <h1 class="header">Student Union Events</h1>
+            <div class="event" id="union-event"></div>
+            <div class="footer" id="union-footer"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
